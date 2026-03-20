@@ -1,0 +1,261 @@
+```html id="8k29fh"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      color: #fff;
+      overflow-x: hidden;
+      background: #0f172a;
+    }
+
+    /* Animated Gradient Background */
+    body::before {
+      content: "";
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(-45deg, #1e3a8a, #9333ea, #ec4899, #0ea5e9);
+      background-size: 400% 400%;
+      animation: gradient 12s ease infinite;
+      z-index: -2;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Floating particles */
+    .particles span {
+      position: fixed;
+      width: 8px;
+      height: 8px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 50%;
+      animation: float 10s linear infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+      }
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+      object-fit: cover;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      padding: 1rem;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: rgba(255,255,255,0.06);
+      border-radius: 15px;
+      backdrop-filter: blur(15px);
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      padding-bottom: 0.5rem;
+    }
+
+    .skills span {
+      display: inline-block;
+      padding: 6px 12px;
+      margin: 5px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.1);
+      font-size: 0.85rem;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 10px;
+    }
+
+    .contact a {
+      color: #7dd3fc;
+      margin-right: 10px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    /* Anime image placeholders */
+    .anime-images {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .anime-images img {
+      width: 180px;
+      border-radius: 12px;
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      section {
+        margin: 1rem;
+        padding: 1.5rem;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Floating particles -->
+<div class="particles">
+  <span style="left:10%; animation-delay:0s;"></span>
+  <span style="left:20%; animation-delay:2s;"></span>
+  <span style="left:30%; animation-delay:4s;"></span>
+  <span style="left:40%; animation-delay:1s;"></span>
+  <span style="left:50%; animation-delay:3s;"></span>
+  <span style="left:60%; animation-delay:5s;"></span>
+  <span style="left:70%; animation-delay:2s;"></span>
+  <span style="left:80%; animation-delay:4s;"></span>
+  <span style="left:90%; animation-delay:1s;"></span>
+</div>
+
+<header>
+  <img src="https://via.placeholder.com/150" alt="Profile Photo">
+  <h1>Your Name</h1>
+  <p>Creative Developer / Anime Aesthetic Portfolio</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Passionate developer with a love for anime aesthetics and modern UI design. 
+    I create visually engaging and interactive web experiences.
+  </p>
+
+  <div class="anime-images">
+    <img src="https://via.placeholder.com/180x240" alt="Anime Girl Placeholder">
+    <img src="https://via.placeholder.com/180x240" alt="Anime Boy Placeholder">
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>UI/UX</span>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Frontend Developer - Company</h3>
+    <p><em>2023 - Present</em></p>
+    <p>Worked on modern UI with animated and aesthetic designs.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Anime Portfolio Website</h3>
+    <p>Interactive animated portfolio with anime theme.</p>
+    <p><a href="#">Live</a> | <a href="#">Code</a></p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email: your.email@example.com</p>
+    <p>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Your Name</p>
+</footer>
+
+</body>
+</html>
+```
